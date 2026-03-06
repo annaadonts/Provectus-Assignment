@@ -1,0 +1,102 @@
+[
+  {
+    "user_id": "user_001",
+    "role": "senior_dev"
+  },
+  {
+    "user_id": "user_002",
+    "role": "intern"
+  },
+  {
+    "user_id": "user_003",
+    "role": "intern"
+  },
+  {
+    "user_id": "user_004",
+    "role": "intern"
+  },
+  {
+    "user_id": "user_005",
+    "role": "senior_dev"
+  },
+  {
+    "user_id": "user_006",
+    "role": "senior_dev"
+  },
+  {
+    "user_id": "user_007",
+    "role": "tech_lead"
+  },
+  {
+    "user_id": "user_008",
+    "role": "intern"
+  },
+  {
+    "user_id": "user_009",
+    "role": "junior_dev"
+  },
+  {
+    "user_id": "user_010",
+    "role": "intern"
+  },
+  {
+    "user_id": "user_011",
+    "role": "intern"
+  },
+  {
+    "user_id": "user_012",
+    "role": "junior_dev"
+  },
+  {
+    "user_id": "user_013",
+    "role": "intern"
+  },
+  {
+    "user_id": "user_014",
+    "role": "intern"
+  },
+  {
+    "user_id": "user_015",
+    "role": "senior_dev"
+  },
+  {
+    "user_id": "user_016",
+    "role": "junior_dev"
+  },
+  {
+    "user_id": "user_017",
+    "role": "intern"
+  },
+  {
+    "user_id": "user_018",
+    "role": "senior_dev"
+  },
+  {
+    "user_id": "user_019",
+    "role": "tech_lead"
+  },
+  {
+    "user_id": "user_020",
+    "role": "intern"
+  },
+  {
+    "user_id": "user_021",
+    "role": "tech_lead"
+  },
+  {
+    "user_id": "user_022",
+    "role": "senior_dev"
+  },
+  {
+    "user_id": "user_023",
+    "role": "junior_dev"
+  },
+  {
+    "user_id": "user_024",
+    "role": "intern"
+  },
+  {
+    "user_id": "user_025",
+    "role": "manager"
+  }
+]
